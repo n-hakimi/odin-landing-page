@@ -1,0 +1,48 @@
+* {
+     border: 1px solid red; 
+     font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.container {
+    border: 2px solid;
+    margin-bottom: 50px;
+    
+}
+
+.nav-bar {
+    display: flex;
+    list-style: none;
+}
+
+.nav-bar #logo {
+    /* width: 800px; */
+}
+
+.hero {
+    background: darkblue;
+    color: white;
+    padding-left: 150px;
+    padding-right: 150px;
+    display: flex;
+    margin-bottom: 50px;
+}
+
+.random-info-section {
+    display: flex;
+    flex-direction: column;
+}
+
+.random-image-list {
+    display: flex;
+    list-style: none;
+}
+
+.call-to-action {
+    display: flex;
+}
+
+img {
+    background: grey;
+    width: 100px;
+    height: 100px;
+}
