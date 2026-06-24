@@ -1,10 +1,9 @@
 * {
-     border: px solid red; 
-     font-family: Verdana, Geneva, Tahoma, sans-serif;
-     margin: 0;
+    margin: 0; 
 }
 body {
     margin: 0px;
+    font-family: roboto;
 }
 
 .container {
@@ -15,39 +14,106 @@ body {
 }
 
 .navbar {
+    padding-top: 20px;
+    padding-left: 50px;
+    padding-right: 50px;
+    background: #1f2937;
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
+.logo h3 {
+    font-size: 24px;
+    color: #f9faf8;
+    transition: color 0.3s ease, transform 0.1s ease;
+}
+.logo h3:hover {
+    color: #3882f6;
+    cursor: pointer;
+    transform: translateY(-3px) scale(1.05);
+}
 li {
     list-style-type: none;
+    font-size: 18px;
+}
+a {
+    color: #e5e7eb;
+    text-decoration: none;
+    transition: color 0.1s ease, transform 0.1s ease;
+    padding-left: 10px;
+}
+a:hover {
+    color: #3882f6;
+    cursor: pointer;
+    transform: translateY(-3px) scale(1.05);
 }
 .header-link ul{
     display: flex;
     gap: 12px;
 }
-.nav-bar #logo {
-    /* width: 800px; */
-}
 
 .hero {
-    background: rgb(23, 23, 61);
+    padding-left: 50px;
+    padding-right: 50px;
+    background: #1f2937;
     color: white;
     display: flex;
     min-height: 50vh;
-    justify-content: center;
+    justify-content: space-between;
     align-items: center;
+    gap: 100px;
 }
 
 .hero div {
     flex: 1;
 }
 
-.hero-left-text p {}
+.hero-left-text h1 {
+    font-size: 48px;
+    color: #f9faf8;
+    font-weight: 900;
+}
+
+.hero-left-text {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.hero-left-text p {
+    font-size: 18px;
+    color: #e5e7eb;
+
+}
+
+.hero-right-img {
+    flex: 1;
+}
 
 .hero-right-img img {
-    min-height: 30px;
+    width: auto;
+    height: 250px;
+
 }
+
+.signup-button {
+    width: 100px;
+    background: #3882f6;
+    color: #f9faf8;
+    border: none;
+    border-radius: 3px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-weight: 600;
+    transition: background-color 0.2s ease;
+}
+.signup-button:hover {
+    background-color: #2873ec;
+    cursor: pointer;
+}
+
 .random-info-list {
     display: flex;
     justify-content: space-between;
@@ -56,17 +122,36 @@ li {
 .content-img {
     height: 100px;
     width: 100px;
-    border: 1px black solid ;
+    border-radius: 10px;
+    border: 3px #3882f6 solid ;
+    object-fit: cover;
+}
+.content-img img {
+    border-radius: 8px;
 }
 .random-info-section {
+    
+    padding-left: 50px;
+    padding-right: 50px;
     display: flex;
     flex-direction: column;
     min-height: 50vh;
     align-items: center;
-    justify-content: space-evenly;
+    justify-content: center;
     flex-wrap: wrap;
+    text-align: center;
 }
-
+.random-info-container {
+    padding-top: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.context-text p {
+    width: 50px;
+}
 .random-image-list {
     display: flex;
     list-style: none;
@@ -80,23 +165,39 @@ img {
     height: 100px;
 }
 .quote-section {
+    padding-left: 50px;
+    padding-right: 50px;
     min-height: 50vh;
     display: flex;
     flex-direction: column;
     justify-content: center;
-    background: lightgray;
+    background: #e5e7eb;
 }
-
+.quote-text {
+    font-size: 36px;
+    font-weight: 300;
+    color: #1f2937;
+}
 .quote-section p {
+    font-size: 24px;
     text-align: end;
 }
-
-.call-to-action {
+.footer-container {
     display: flex;
-    min-height: 30vh;
+    justify-content: center;
+    align-items: center;
+    margin-top: 80px;
+}
+.call-to-action {
+    padding-left: 100px;
+    padding-right: 100px;
+    display: flex;
+    width: 500px;
+    border-radius: 10px;
+    min-height: 15vh;
     align-items: center;
     justify-content: center;
-    background: rgb(89, 89, 233);
+    background: #3882f6;
     color: white;
 }
 
@@ -106,4 +207,8 @@ img {
 
 .cta-text p {
     font-size: small;
+}
+
+.cta-button {
+    border: 1px solid white;
 }
